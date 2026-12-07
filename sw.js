@@ -1,4 +1,4 @@
-const CACHE='neo-hub-v2';
+const CACHE='neo-hub-v3';
 const ASSETS=['./','./index.html','./manifest.json','./icon.svg'];
 
 self.addEventListener('install',event=>{
