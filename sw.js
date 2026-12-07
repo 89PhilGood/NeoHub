@@ -1,5 +1,5 @@
-const CACHE='neo-hub-v3';
-const ASSETS=['./','./index.html','./manifest.json','./icon.svg'];
+const CACHE='neo-hub-v4';
+const ASSETS=['./','./index.html','./manifest.json','./icon.svg','./apple-touch-icon.png'];
 
 self.addEventListener('install',event=>{
   event.waitUntil(
