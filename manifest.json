@@ -2,15 +2,16 @@
   "name": "NEO HUB",
   "short_name": "NEO HUB",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#06132b",
   "theme_color": "#07152f",
   "icons": [
     {
-      "src": "icon.svg",
+      "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
